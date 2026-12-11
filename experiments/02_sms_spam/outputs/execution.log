@@ -1,0 +1,31 @@
+Raw SMS rows: 5572
+Unique messages: 5169
+Epoch 1/10
+52/52 - 0s - 8ms/step - accuracy: 0.8419 - loss: 0.4928 - val_accuracy: 0.8742 - val_loss: 0.2686
+Epoch 2/10
+52/52 - 0s - 8ms/step - accuracy: 0.8888 - loss: 0.1921 - val_accuracy: 0.9468 - val_loss: 0.1585
+Epoch 3/10
+52/52 - 0s - 8ms/step - accuracy: 0.9828 - loss: 0.0861 - val_accuracy: 0.9734 - val_loss: 0.0897
+Epoch 4/10
+52/52 - 0s - 8ms/step - accuracy: 0.9924 - loss: 0.0304 - val_accuracy: 0.9758 - val_loss: 0.0875
+Epoch 5/10
+52/52 - 0s - 8ms/step - accuracy: 0.9967 - loss: 0.0130 - val_accuracy: 0.9758 - val_loss: 0.0928
+Epoch 6/10
+52/52 - 0s - 9ms/step - accuracy: 0.9982 - loss: 0.0081 - val_accuracy: 0.9770 - val_loss: 0.0996
+Epoch 7/10
+52/52 - 0s - 9ms/step - accuracy: 0.9994 - loss: 0.0049 - val_accuracy: 0.9770 - val_loss: 0.1031
+Epoch 8/10
+52/52 - 0s - 8ms/step - accuracy: 0.9991 - loss: 0.0034 - val_accuracy: 0.9782 - val_loss: 0.1064
+Epoch 9/10
+52/52 - 0s - 8ms/step - accuracy: 0.9997 - loss: 0.0019 - val_accuracy: 0.9758 - val_loss: 0.1130
+Epoch 10/10
+52/52 - 0s - 8ms/step - accuracy: 0.9991 - loss: 0.0023 - val_accuracy: 0.9770 - val_loss: 0.1149
+              precision    recall  f1-score   support
+
+         Ham       0.98      0.99      0.99       903
+        Spam       0.94      0.85      0.89       131
+
+    accuracy                           0.97      1034
+   macro avg       0.96      0.92      0.94      1034
+weighted avg       0.97      0.97      0.97      1034
+

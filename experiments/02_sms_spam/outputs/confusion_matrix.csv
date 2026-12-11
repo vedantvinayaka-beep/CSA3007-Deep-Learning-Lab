@@ -1,0 +1,3 @@
+actual / predicted,Ham,Spam
+Ham,896,7
+Spam,20,111

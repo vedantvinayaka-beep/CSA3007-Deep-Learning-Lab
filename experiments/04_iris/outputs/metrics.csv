@@ -1,0 +1,2 @@
+accuracy,test_samples,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted
+0.8,30,0.8253968253968255,0.7999999999999999,0.7916666666666666,0.8253968253968256,0.8,0.7916666666666666

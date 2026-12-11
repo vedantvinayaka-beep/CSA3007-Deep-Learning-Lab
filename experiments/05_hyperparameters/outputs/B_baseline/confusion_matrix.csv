@@ -1,0 +1,3 @@
+actual / predicted,malignant,benign
+malignant,40,2
+benign,4,68

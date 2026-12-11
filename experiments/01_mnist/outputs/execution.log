@@ -1,0 +1,38 @@
+Dataset shape: (42000, 785)
+Epoch 1/10
+105/105 - 1s - 7ms/step - accuracy: 0.8172 - loss: 0.6570 - val_accuracy: 0.9116 - val_loss: 0.3200
+Epoch 2/10
+105/105 - 1s - 6ms/step - accuracy: 0.9332 - loss: 0.2319 - val_accuracy: 0.9330 - val_loss: 0.2238
+Epoch 3/10
+105/105 - 1s - 6ms/step - accuracy: 0.9499 - loss: 0.1733 - val_accuracy: 0.9424 - val_loss: 0.1869
+Epoch 4/10
+105/105 - 1s - 6ms/step - accuracy: 0.9619 - loss: 0.1330 - val_accuracy: 0.9530 - val_loss: 0.1623
+Epoch 5/10
+105/105 - 1s - 6ms/step - accuracy: 0.9701 - loss: 0.1072 - val_accuracy: 0.9574 - val_loss: 0.1484
+Epoch 6/10
+105/105 - 1s - 6ms/step - accuracy: 0.9749 - loss: 0.0892 - val_accuracy: 0.9576 - val_loss: 0.1414
+Epoch 7/10
+105/105 - 1s - 6ms/step - accuracy: 0.9788 - loss: 0.0742 - val_accuracy: 0.9609 - val_loss: 0.1360
+Epoch 8/10
+105/105 - 1s - 6ms/step - accuracy: 0.9832 - loss: 0.0612 - val_accuracy: 0.9641 - val_loss: 0.1227
+Epoch 9/10
+105/105 - 1s - 7ms/step - accuracy: 0.9860 - loss: 0.0514 - val_accuracy: 0.9640 - val_loss: 0.1266
+Epoch 10/10
+105/105 - 1s - 6ms/step - accuracy: 0.9882 - loss: 0.0432 - val_accuracy: 0.9632 - val_loss: 0.1225
+              precision    recall  f1-score   support
+
+           0       0.98      0.97      0.97       827
+           1       0.97      0.99      0.98       937
+           2       0.98      0.97      0.97       835
+           3       0.96      0.94      0.95       870
+           4       0.95      0.98      0.96       814
+           5       0.95      0.96      0.95       759
+           6       0.99      0.98      0.99       827
+           7       0.96      0.98      0.97       880
+           8       0.96      0.95      0.95       813
+           9       0.96      0.93      0.94       838
+
+    accuracy                           0.97      8400
+   macro avg       0.97      0.96      0.96      8400
+weighted avg       0.97      0.97      0.97      8400
+

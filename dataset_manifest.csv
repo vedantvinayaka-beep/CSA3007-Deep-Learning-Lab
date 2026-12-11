@@ -1,0 +1,6 @@
+experiment,file,rows,sha256,source
+1,experiments/01_mnist/dataset/mnist.csv,42000,b35cc952c291f03d995f48721373e69454f689e299d724bd9a5927bdabddfeed,User-supplied Handwritten Digit Recognition Using ANN.csv (renamed without altering bytes).
+2,experiments/02_sms_spam/dataset/spam.csv,5572,440e6ea9fa825578abfdd7b7932ef8393d72ef86c0c33f64676705ce40b1dfc2,"User-supplied spam.csv, unmodified."
+3,experiments/03_house_prices/dataset/kc_house_data.csv,21613,d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e,"User-supplied kc_house_data.csv, unmodified."
+4,experiments/04_iris/dataset/iris.csv,150,1928a17e4483e3cee2ef798b8183bf73ff286da0e5cf195c13afd83ea8d67fed,Built-in scikit-learn load_iris dataset.
+5,experiments/05_hyperparameters/dataset/breast_cancer.csv,569,605cd5e1d8275ca5029fb7f3d135ed44b2081972202801db0d71fade218d1054,Built-in scikit-learn load_breast_cancer dataset.
