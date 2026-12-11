@@ -1,0 +1,46 @@
+name: Generate ANN lab datasets and results
+on:
+  workflow_dispatch:
+    inputs:
+      commit_results:
+        description: 'Commit generated datasets, sample images and outputs to this branch'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  run-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Train all five experiments
+        run: |
+          set -o pipefail
+          python run_experiments.py 2>&1 | tee execution.log
+      - name: Upload downloadable results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CSA3007-lab-results
+          path: |
+            experiments/
+            execution.log
+      - name: Commit generated files to repository
+        if: ${{ success() && inputs.commit_results }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate ANN datasets and measured experiment results'
+            git push
+          fi
