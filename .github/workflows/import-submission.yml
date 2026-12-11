@@ -1,0 +1,36 @@
+name: Import lab submission
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - CSA3007_Submission_Repository.zip
+permissions:
+  contents: write
+jobs:
+  import:
+    if: ${{ github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract prepared lab archive
+        run: |
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          archive = Path('CSA3007_Submission_Repository.zip')
+          root = Path.cwd().resolve()
+          with zipfile.ZipFile(archive) as z:
+              for item in z.infolist():
+                  target = (root / item.filename).resolve()
+                  if not target.is_relative_to(root) or '.git' in Path(item.filename).parts:
+                      raise ValueError('Unsafe archive path')
+                  if item.filename.startswith('.github/'):
+                      continue
+                  z.extract(item, root)
+          PY
+          git add -- .
+          git rm CSA3007_Submission_Repository.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import complete CSA3007 submission"
+          git push
